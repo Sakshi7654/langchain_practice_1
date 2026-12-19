@@ -1,0 +1,4 @@
+HumanMessage(content="I ordered a laptop last week but it hasn't arrived yet.")
+AIMessage(content="I'm sorry about the delay. Could you share your order ID so I can check?")
+HumanMessage(content="Sure, it's ORD12345.")
+AIMessage(content="Thanks. Your order is in transit and should reach you in 2 days.")
